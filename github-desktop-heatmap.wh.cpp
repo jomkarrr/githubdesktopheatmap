@@ -15,7 +15,39 @@
 // ==/WindhawkModReadme==
 
 // ==WindhawkModSettings==
-/*...*/
+/*
+- username: ""
+  $name: GitHub Username
+  $description: GitHub username whose contribution calendar will be displayed.
+
+- token: ""
+  $name: GitHub Token
+  $description: Personal access token used to access the GitHub API.
+
+- refreshMinutes: 60
+  $name: Refresh Interval
+  $description: Number of minutes between GitHub data refreshes.
+
+- squareSize: 11
+  $name: Square Size
+  $description: Size of each contribution square in pixels.
+
+- squareGap: 3
+  $name: Square Gap
+  $description: Space between contribution squares.
+
+- xPosition: 40
+  $name: X Position
+  $description: Horizontal position of the heatmap.
+
+- yPosition: 40
+  $name: Y Position
+  $description: Vertical position of the heatmap.
+
+- showLabels: true
+  $name: Show Labels
+  $description: Display month and weekday labels.
+*/
 // ==/WindhawkModSettings==
 
 #include <windows.h>
