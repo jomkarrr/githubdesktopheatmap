@@ -94,3 +94,9 @@ Square Gap:      3
 X Position:      40
 Y Position:      40
 Show Labels:     ON
+```
+
+---
+> Last updated: 4 Dec 2026
+> Status: Actively maintained.
+> Focus: Clean code & clear docs.
