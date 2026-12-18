@@ -97,6 +97,6 @@ Show Labels:     ON
 ```
 
 ---
-> Last updated: 4 Dec 2026
+> Last updated: 18 Dec 2026
 > Status: Actively maintained.
 > Focus: Clean code & clear docs.
