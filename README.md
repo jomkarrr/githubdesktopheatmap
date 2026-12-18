@@ -99,4 +99,4 @@ Show Labels:     ON
 ---
 > Last updated: 18 Dec 2026
 > Status: Open for improvements.
-> Focus: Clean code & clear docs.
+> Focus: Small, steady improvements.
